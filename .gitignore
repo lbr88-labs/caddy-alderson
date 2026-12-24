@@ -1,0 +1,7 @@
+/caddy
+/dist/
+*.exe
+*.test
+coverage.out
+.idea/
+.vscode/
